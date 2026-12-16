@@ -12,7 +12,7 @@ export function CartPage() {
 
   const handleRemoveItem = (productId: string) => {
     removeItem(productId);
-    toast.success("Item removed from cart");
+    toast.info("Item removed from cart");
   };
 
   const handleDecreaseQuantity = (productId: string, quantity: number) => {

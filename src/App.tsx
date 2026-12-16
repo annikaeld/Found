@@ -21,6 +21,7 @@ function App() {
     <>
       <AppRoutes />
       <Toaster
+        richColors
         position="top-right"
         offset={{
           top: 70,
