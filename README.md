@@ -8,7 +8,7 @@ Found was developed as a JavaScript Frameworks course assignment. The applicatio
 ## Description
 
 - A user may browse products retrieved from the `/online-shop` endpoint.
-- A user may search for products by title and select a result to open its product page.
+- A user may filter products by title or tag, sort the results by price or rating and select a product to view its details.
 - A user may view a product’s image, description, price, discount, rating, tags, and reviews.
 - A user may add products to the shopping cart.
 - A user may increase or decrease product quantities.
@@ -19,17 +19,43 @@ Found was developed as a JavaScript Frameworks course assignment. The applicatio
 
 ## Features
 
-- Responsive layout for desktop, tablet, and mobile.
-- Dynamic client-side product search.
+- Responsive layout for desktop, tablet and mobile.
+- Dynamic product filtering by title and tags.
+- Sorting by price and customer rating.
+- URL-based search and sorting preferences.
+- Dynamic result counter and filter reset.
+- Dedicated empty state for searches without results.
 - Product detail pages using dynamic routes.
 - Conditional discount prices and sale badges.
-- Toast notifications when products are added or removed.
+- Colour-coded toast notifications with descriptive icons.
 - Persistent shopping cart using Zustand and local storage.
 - Adjustable quantities and derived cart totals.
 - Checkout success page that clears the cart.
 - Contact form with on-blur validation and clear error messages.
-- Loading, empty, not-found, and API error states.
+- Loading, empty, not-found and API error states.
 - Light and dark theme support.
+
+## Portfolio improvements
+
+I revisited Found in December 2026 as part of my final portfolio assignment at Noroff. I wanted to apply knowledge gained through subsequent projects and address feedback from my original submission.
+
+### Search and filtering
+
+I replaced the separate search results list with dynamic filtering of the product grid. This allows users to compare matching products directly, including prices, discounts and ratings.
+
+I also introduced sorting, a result counter and a dedicated empty state with an option to reset the search.
+
+### State management
+
+I implemented URL-based search and sorting using React Router's useSearchParams. This preserves user preferences when refreshing the page or returning from a product detail page and makes filtered results shareable.
+
+### User interface and feedback
+
+Based on feedback from my teacher, I reduced repetitive wording, adjusted spacing on smaller screens and introduced colour-coded toast notifications with distinct icons for adding and removing products from the cart.
+
+### Dependency maintenance
+
+An npm audit identified 31 vulnerabilities, including two critical ones. I updated the dependencies using npm audit fix without forcing upgrades. The subsequent audit reported zero known vulnerabilities, and the production build completed successfully.
 
 ## Tech Stack & Tools
 

@@ -209,3 +209,25 @@ Where applicable, the implementation suggestions followed patterns and examples 
 **Assistance received:** ChatGPT reviewed the structure, wording and technical accuracy of my reflection. We discussed how to describe my framework and tool choices, challenges, existing skills and development process accurately and concisely. ChatGPT also helped interpret the requirement to include the AI usage log in both the repository and the reflection report.
 
 **Outcome:** I completed and clarified the reflection without making further changes to the application functionality. I also copied the updated AI usage log into the reflection as an appendix.
+
+## Portfolio improvements – December 2026
+
+**Tool:** ChatGPT (OpenAI)
+
+**Purpose:** Reviewing existing code, discussing potential improvements and applying knowledge gained since the original submission.
+
+**How AI was used:**
+
+- Reviewing the existing implementation and identifying opportunities for improvement.
+- Discussing alternative approaches to product filtering, sorting and state management.
+- Providing implementation suggestions and code examples for URL-based state management using React Router.
+- Exploring ways to address teacher feedback regarding repetitive wording and toast notifications.
+- Interpreting npm audit results and discussing dependency updates.
+- Troubleshooting deployment issues following a change of GitHub repository.
+- Assisting with documentation and reviewing the wording of project reflections.
+
+**Outcome:**
+
+I implemented and tested improvements to the product search, sorting functionality and user interface. I also updated project dependencies and reconfigured the deployment to use the correct repository.
+
+The original assignment requirements influenced several of my earlier implementation decisions. Revisiting the project gave me an opportunity to reconsider these decisions and evaluate alternative solutions from a usability perspective.
